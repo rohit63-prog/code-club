@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join Code Club | Department of Computer Science</title>
+<meta name="description" content="Apply to Code Club, the new coding club of the Computer Science department.">
+<meta property="og:title" content="Join Code Club">
+<meta property="og:description" content="Learn, build and compete together. Applications are open.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f6f8ff;--card:#fff;--ink:#14213d;--blue:#2743d6;--on:#fff;--sun:#ffb703;--line:#cfd6f0}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1830;--card:#182444;--ink:#eef1ff;--blue:#93a5ff;--on:#0f1830;--line:#34426b}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "IBM Plex Sans",sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.1;margin:0 0 .5em}
+h1{font-size:clamp(2.6rem,8vw,5rem)}h2{font-size:2rem}
+section,nav,footer{max-width:960px;margin:auto;padding:48px 20px}
+nav{display:flex;flex-wrap:wrap;gap:20px;padding-block:18px}a{color:var(--blue)}
+.hero{display:grid;gap:32px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:center}
+.btn,button{display:inline-block;background:var(--blue);color:var(--on);border:0;border-radius:6px;padding:11px 18px;font:600 1rem "IBM Plex Sans",sans-serif;cursor:pointer;text-decoration:none}
+pre{background:#14213d;color:#fff;border-radius:10px;padding:24px;border-bottom:8px solid var(--sun);white-space:pre-wrap;overflow-wrap:anywhere}
+pre b{color:var(--sun)}
+.grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.grid div{border-top:4px solid var(--sun);padding-top:12px}
+form{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px;display:grid;gap:14px}
+label{display:grid;gap:4px;font-weight:600}
+input,select,textarea{font:inherit;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);width:100%}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.share{display:flex;flex-wrap:wrap;gap:10px}
+/* 60-30-10: neutral = --bg, brand = --brand, accent = --sun */
+:root{--brand:#2743d6}
+header,#activities,footer{background:var(--brand);color:#fff}
+nav a{color:#fff}
+#activities,footer{max-width:none;padding-inline:max(20px,calc((100% - 920px)/2))}
+.btn,button{background:var(--sun);color:#14213d}
+:focus-visible{outline-color:var(--brand)}
+header :focus-visible{outline-color:var(--sun)}
+</style>
+</head>
+<body>
+<header>
+<nav><a href="#about">About</a><a href="#activities">What we do</a><a href="#apply">Apply</a><a href="#share">Share</a></nav>
+
+<section class="hero">
+  <div>
+    <h1>Code Club is open. Come build with us.</h1>
+    <p>The new coding club of the Computer Science department. Beginners are welcome.</p>
+    <a class="btn" href="#apply">Apply to join</a>
+  </div>
+  <pre aria-hidden="true">club = CodeClub()
+club.add_member(
+  name="<b id="pName">your name</b>",
+  loves="<b id="pTrack">coding</b>"
+)
+print("Welcome aboard!")</pre>
+</section>
+
+</header>
+
+<section id="about">
+  <h2>About the club</h2>
+  <p>Code Club is a student community where we learn programming by doing it together. Classes teach the concepts; the club gives you time, teammates and projects to practise them.</p>
+  <h2>Why join?</h2>
+  <p>Nobody starts as an expert. Every good programmer once stared at an error they did not understand. Here you can ask, try, fail and fix it with people beside you, and leave with projects you can show.</p>
+</section>
+
+<section id="activities">
+  <h2>What we do</h2>
+  <div class="grid">
+    <div><h3>Weekly coding sessions</h3><p>Python, C++, Java and problem solving, starting from the basics.</p></div>
+    <div><h3>Team projects</h3><p>Build websites and apps, and learn Git and GitHub on the way.</p></div>
+    <div><h3>Contests and hackathons</h3><p>Practise together and compete as a team.</p></div>
+    <div><h3>Peer mentoring</h3><p>Seniors help juniors, and everyone explains what they know.</p></div>
+  </div>
+</section>
+
+<section id="apply">
+  <h2>Apply to join</h2>
+  <form id="form">
+    <label>Full name<input name="name" required></label>
+    <label>College email<input name="email" type="email" required></label>
+    <label>Roll number<input name="roll" required></label>
+    <label>Year<select name="year" required><option value="">Choose your year</option><option>1st</option><option>2nd</option><option>3rd</option><option>4th</option></select></label>
+    <label>Main interest<select name="track"><option>Web development</option><option>App development</option><option>Competitive programming</option><option>AI and data</option></select></label>
+    <label>Why do you want to join?<textarea name="why" rows="4" required maxlength="500"></textarea></label>
+    <button id="send">Send application</button>
+    <p id="status" role="status"></p>
+  </form>
+</section>
+
+<section id="share">
+  <h2>Invite a friend</h2>
+  <div class="share">
+    <a class="btn" data-url="https://wa.me/?text=">WhatsApp</a>
+    <a class="btn" data-url="https://t.me/share/url?url=">Telegram</a>
+    <a class="btn" data-url="https://www.linkedin.com/sharing/share-offsite/?url=">LinkedIn</a>
+    <a class="btn" data-url="https://twitter.com/intent/tweet?url=">X</a>
+    <button type="button" id="copy">Copy link</button>
+  </div>
+  <p id="copied" role="status"></p>
+</section>
+<footer>Code Club, Department of Computer Science</footer>
+
+<script>
+// Paste your Google Apps Script web app URL here (see Code.gs)
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzHdSVH8-jqjBCmqquOtPPLRrXJUcZThIYxYAUxFbd4IXAD5X1YMrycDpEYJBPEavfTzA/exec";
+
+const $ = id => document.getElementById(id);
+const form = $("form");
+
+form.addEventListener("input", () => {
+  $("pName").textContent = form.elements["name"].value || "your name";
+  $("pTrack").textContent = form.elements["track"].value;
+});
+
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  if (!SCRIPT_URL) {
+    $("status").textContent = "Demo mode: your application was NOT saved. The form is not connected yet.";
+    return;
+  }
+  $("send").disabled = true;
+  $("status").textContent = "Sending...";
+  try {
+    const res = await fetch(SCRIPT_URL, { method: "POST", body: new URLSearchParams(new FormData(form)) });
+    if (!(await res.json()).ok) throw new Error();
+    form.reset();
+    $("status").textContent = "Application sent. We will email you soon.";
+  } catch {
+    $("status").textContent = "Could not send. Check your connection and try again.";
+  }
+  $("send").disabled = false;
+});
+
+const link = location.href.split("#")[0];
+document.querySelectorAll("[data-url]").forEach(a => {
+  const isWhatsApp = a.dataset.url.includes("wa.me");
+  a.href = a.dataset.url + encodeURIComponent(isWhatsApp ? "Join our Code Club: " + link : link);
+  a.target = "_blank";
+  a.rel = "noopener";
+});
+$("copy").onclick = async () => {
+  try { await navigator.clipboard.writeText(link); $("copied").textContent = "Link copied."; }
+  catch { $("copied").textContent = "Copy this link: " + link; }
+};
+</script>
+</body>
+</html>
